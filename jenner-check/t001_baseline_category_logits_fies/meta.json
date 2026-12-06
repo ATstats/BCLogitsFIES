@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_baseline_category_logits_fies",
+  "source_file": "Baseline Category Logits FIES.sas",
+  "source_blob_sha": "c5b722e24d55057117ecc91f82e7712e45f6a883",
+  "source_commit": "706555b5daff7d1351a0d065bb5bd1c577f5b49a",
+  "notes": "Baseline-category (generalized logit) models of house type on FIES expenditures; script unchanged, preceded by a data step holding a 77-row sample of FIESSORT.csv in place of catdata.fiesproj."
+}

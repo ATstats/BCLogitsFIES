@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-06T15:39:30.818353+00:00",
+  "_captured_run_id": "r_977492352ec04d04b093e5f97bbf1b8c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: There were 77 observations read from the data set CATDATA.FIESPROJ.",
+    "NOTE: The data set CATDATA.FIESSORT has 77 observations and 12 variables.",
+    "NOTE: PROC LOGISTIC data=CATDATA.FIESSORT"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
