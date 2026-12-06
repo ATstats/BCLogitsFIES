@@ -1,0 +1,537 @@
+                                                   The Jenner System                15:39 Sunday, December 6, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                               House    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                                   1          41       53.25            41        53.25
+                                   2          18       23.38            59        76.62
+                                   3          18       23.38            77       100.00
+
+                                                       Full Model                   15:39 Sunday, December 6, 2026     2
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   CATDATA.FIESSORT 
+                                      Response Variable          House            
+                                      Number of Response Levels  3                
+                                      Model                      generalized logit
+                                      Optimization Technique     Newton-Raphson   
+
+                                         Number of Observations Read        77
+                                         Number of Observations Used        77
+
+                                                    Response Profile            
+
+                                        Ordered Value  House     Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      41
+                                                    2  2                      18
+                                                    3  3                      18
+
+                                Logits modeled use House='3' as the reference category.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               160.326                   164.611
+                                  SC                165.014                   211.487
+                                  -2 Log L          156.326                   124.611
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     31.7156        18      0.0238
+                                   Score                24.3909        18      0.1426
+                                   Wald                  6.3025        18      0.9948
+
+                                       Analysis of Maximum Likelihood Estimates                            
+
+            Parameter             House           DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+            --------------------  --------  --------  --------  --------------  ---------------  ----------
+            Intercept             1                1    1.8448          0.7910           5.4394      0.0197
+            Intercept             2                1   -1.2616          0.9736           1.6793      0.1950
+            ExtendedFamily        1                1    0.6658          0.7007           0.9028      0.3420
+            ExtendedFamily        2                1   -0.8944          0.9733           0.8444      0.3582
+            NonRelated            1                1   -0.4577          1.0510           0.1897      0.6632
+            NonRelated            2                1   -1.1197          1.5676           0.5102      0.4751
+            Total Food Expenditu  1                1  -5.93E-6        1.077E-5           0.3032      0.5819
+            Total Food Expenditu  2                1  2.987E-5        1.299E-5           5.2880      0.0215
+            Clothing, Footwear a  1                1  -3.54E-5        9.059E-5           0.1524      0.6962
+            Clothing, Footwear a  2                1  -1.15E-4        9.413E-5           1.4910      0.2221
+            Housing and water Ex  1                1  -2.81E-5        1.665E-5           2.8551      0.0911
+            Housing and water Ex  2                1  -1.53E-5        2.069E-5           0.5433      0.4611
+            Medical Care Expendi  1                1  1.488E-5        2.978E-5           0.2496      0.6173
+            Medical Care Expendi  2                1   3.33E-5        3.581E-5           0.8646      0.3525
+            Transportation Expen  1                1  1.569E-5        1.747E-5           0.8068      0.3691
+            Transportation Expen  2                1  -1.12E-4        5.173E-5           4.6523      0.0310
+            Communication Expend  1                1  5.316E-5        1.154E-4           0.2123      0.6449
+            Communication Expend  2                1  2.506E-4        1.504E-4           2.7758      0.0957
+            Education Expenditur  1                1  1.145E-5        2.017E-5           0.3220      0.5704
+            Education Expenditur  2                1  -1.43E-5        2.248E-5           0.4058      0.5241
+
+                                                  Odds Ratio Estimates                           
+
+                                                                       95% Wald Confidence Limits
+                       Effect                House     Point Estimate                            
+                       --------------------  --------  --------------  ------------  ------------
+                       ExtendedFamily        1                  1.946         0.493         7.684
+                       ExtendedFamily        2                  0.409         0.061         2.755
+                       NonRelated            1                  0.633         0.081         4.963
+                       NonRelated            2                  0.326         0.015         7.048
+                       Total Food Expenditu  1                  1.000         1.000         1.000
+                       Total Food Expenditu  2                  1.000         1.000         1.000
+                       Clothing, Footwear a  1                  1.000         1.000         1.000
+                       Clothing, Footwear a  2                  1.000         1.000         1.000
+                       Housing and water Ex  1                  1.000         1.000         1.000
+                       Housing and water Ex  2                  1.000         1.000         1.000
+                       Medical Care Expendi  1                  1.000         1.000         1.000
+                       Medical Care Expendi  2                  1.000         1.000         1.000
+                       Transportation Expen  1                  1.000         1.000         1.000
+                       Transportation Expen  2                  1.000         1.000         1.000
+                       Communication Expend  1                  1.000         1.000         1.000
+                       Communication Expend  2                  1.000         1.000         1.001
+                       Education Expenditur  1                  1.000         1.000         1.000
+                       Education Expenditur  2                  1.000         1.000         1.000
+
+                                   Parameter Estimates and Wald Confidence Intervals       
+
+                                                                      95% Confidence Limits
+                            Parameter             House     Estimate                       
+                            --------------------  --------  --------  ----------  ---------
+                            Intercept             1           1.8448      0.2945     3.3952
+                            Intercept             2          -1.2616     -3.1698     0.6465
+                            ExtendedFamily        1           0.6658     -0.7076     2.0392
+                            ExtendedFamily        2          -0.8944     -2.8020     1.0133
+                            NonRelated            1          -0.4577     -2.5176     1.6021
+                            NonRelated            2          -1.1197     -4.1921     1.9527
+                            Total Food Expenditu  1         -5.93E-6     -2.7E-5   1.518E-5
+                            Total Food Expenditu  2         2.987E-5    4.411E-6   5.532E-5
+                            Clothing, Footwear a  1         -3.54E-5    -2.13E-4   1.422E-4
+                            Clothing, Footwear a  2         -1.15E-4    -2.99E-4   6.956E-5
+                            Housing and water Ex  1         -2.81E-5    -6.07E-5   4.498E-6
+                            Housing and water Ex  2         -1.53E-5    -5.58E-5   2.531E-5
+                            Medical Care Expendi  1         1.488E-5    -4.35E-5   7.325E-5
+                            Medical Care Expendi  2          3.33E-5    -3.69E-5   1.035E-4
+                            Transportation Expen  1         1.569E-5    -1.86E-5   4.994E-5
+                            Transportation Expen  2         -1.12E-4    -2.13E-4   -1.02E-5
+                            Communication Expend  1         5.316E-5    -1.73E-4   2.793E-4
+                            Communication Expend  2         2.506E-4    -4.42E-5   5.454E-4
+                            Education Expenditur  1         1.145E-5    -2.81E-5   5.098E-5
+                            Education Expenditur  2         -1.43E-5    -5.84E-5   2.974E-5
+
+                                   Odds Ratio Estimates and Wald Confidence Intervals   
+
+                                                                   95% Confidence Limits
+                                Odds Ratio               Estimate                       
+                                -----------------------  --------  ----------  ---------
+                                House 1: ExtendedFamily     1.946       0.493      7.684
+                                House 2: ExtendedFamily     0.409       0.061      2.755
+                                House 1: NonRelated         0.633       0.081      4.963
+                                House 2: NonRelated         0.326       0.015      7.048
+
+                                   Odds Ratio Estimates and Wald Confidence Intervals            
+
+                                                                            95% Confidence Limits
+                       Effect                House          Unit  Estimate                       
+                       --------------------  --------  ---------  --------  ----------  ---------
+                       ExtendedFamily        1            1.0000     1.946       0.493      7.684
+                       ExtendedFamily        2            1.0000     0.409       0.061      2.755
+                       NonRelated            1            1.0000     0.633       0.081      4.963
+                       NonRelated            2            1.0000     0.326       0.015      7.048
+                       Total Food Expenditu  1         2000.0000     0.988       0.947      1.031
+                       Total Food Expenditu  2         2000.0000     1.062       1.009      1.117
+                       Clothing, Footwear a  1         2000.0000     0.932       0.653      1.329
+                       Clothing, Footwear a  2         2000.0000     0.795       0.549      1.149
+                       Housing and water Ex  1         2000.0000     0.945       0.886      1.009
+                       Housing and water Ex  2         2000.0000     0.970       0.894      1.052
+                       Medical Care Expendi  1         2000.0000     1.030       0.917      1.158
+                       Medical Care Expendi  2         2000.0000     1.069       0.929      1.230
+                       Transportation Expen  1         2000.0000     1.032       0.964      1.105
+                       Transportation Expen  2         2000.0000     0.800       0.653      0.980
+                       Communication Expend  1         2000.0000     1.112       0.708      1.748
+                       Communication Expend  2         2000.0000     1.651       0.915      2.977
+                       Education Expenditur  1         2000.0000     1.023       0.945      1.107
+                       Education Expenditur  2         2000.0000     0.972       0.890      1.061
+
+                                                                                                                                                                                                                                                               Estimated Correlation Matrix                                                                                                                                                                                                                                                               
+
+Parameter                           Intercept_1  Intercept_2  ExtendedFamily_1  ExtendedFamily_2  NonRelated_1  NonRelated_2  Total Food Expenditure_1  Total Food Expenditure_2  Clothing, Footwear and Other Wea_1  Clothing, Footwear and Other Wea_2  Housing and water Expenditure_1  Housing and water Expenditure_2  Medical Care Expenditure_1  Medical Care Expenditure_2  Transportation Expenditure_1  Transportation Expenditure_2  Communication Expenditure_1  Communication Expenditure_2  Education Expenditure_1  Education Expenditure_2
+----------------------------------  -----------  -----------  ----------------  ----------------  ------------  ------------  ------------------------  ------------------------  ----------------------------------  ----------------------------------  -------------------------------  -------------------------------  --------------------------  --------------------------  ----------------------------  ----------------------------  ---------------------------  ---------------------------  -----------------------  -----------------------
+Intercept_1                                   1     0.439081          -0.04041          -0.02545      -0.23663      -0.07782                  -0.69459                  -0.29612                            -0.09918                            -0.04352                         -0.20722                          -0.0673                    0.035715                    0.008081                      0.166031                      0.034506                     0.228098                     0.098318                 0.232556                 0.101495
+Intercept_2                            0.439081            1          -0.03768          0.060425      -0.11722      -0.14486                  -0.24264                  -0.70876                            -0.07086                            -0.07247                         -0.10458                         -0.04375                    0.009536                    -0.15331                      0.035129                      0.206884                     0.137775                     0.074472                 0.094103                 0.186274
+ExtendedFamily_1                       -0.04041     -0.03768                 1          0.466621      0.194782      0.097714                  -0.20764                  -0.08927                            0.047441                             0.02907                          -0.0753                         -0.02003                    -0.07471                    -0.06115                      0.128859                      0.008626                      -0.0524                     -0.01956                 0.063983                 0.018048
+ExtendedFamily_2                       -0.02545     0.060425          0.466621                 1      0.102579      0.201695                   -0.0679                  -0.25527                            0.002592                            0.126981                         -0.03726                         -0.07636                    -0.05734                    -0.18987                      0.050524                      0.149619                     -0.00109                     -0.11888                 0.011882                 0.158572
+NonRelated_1                           -0.23663     -0.11722          0.194782          0.102579             1      0.352386                   -0.0091                  -0.01965                               0.009                            0.030291                         0.115333                         0.055313                    0.001815                    -0.01543                      0.161066                      0.061226                     -0.10021                     -0.07946                 -0.19921                 -0.07322
+NonRelated_2                           -0.07782     -0.14486          0.097714          0.201695      0.352386             1                  -0.02474                    -0.088                            0.018983                            0.166967                         0.036448                         0.010273                    0.004374                    -0.00476                      0.074282                       0.19113                     -0.05561                     -0.19388                 -0.06065                 0.088612
+Total Food Expenditure_1               -0.69459     -0.24264          -0.20764           -0.0679       -0.0091      -0.02474                         1                  0.385014                            -0.21418                             -0.0908                         -0.27092                         -0.16088                    0.096399                    0.049703                      -0.27029                      -0.00885                     0.041368                     0.040349                 -0.02827                 -0.01509
+Total Food Expenditure_2               -0.29612     -0.70876          -0.08927          -0.25527      -0.01965        -0.088                  0.385014                         1                            -0.05624                            -0.29784                         -0.11401                         -0.36194                    0.065076                    0.329531                       -0.1228                      -0.44322                     0.054711                     0.345523                 -0.04249                 -0.26594
+Clothing, Footwear and Other Wea_1     -0.09918     -0.07086          0.047441          0.002592         0.009      0.018983                  -0.21418                  -0.05624                                   1                            0.409798                         0.147803                         0.061267                    -0.21368                    -0.05615                      -0.13987                      -0.04024                     -0.37865                     -0.12031                 -0.37954                 -0.17077
+Clothing, Footwear and Other Wea_2     -0.04352     -0.07247           0.02907          0.126981      0.030291      0.166967                   -0.0908                  -0.29784                            0.409798                                   1                         0.056734                          0.13674                    -0.08635                    -0.26963                      -0.05094                      0.200726                     -0.18196                     -0.44608                 -0.12687                 0.079001
+Housing and water Expenditure_1        -0.20722     -0.10458           -0.0753          -0.03726      0.115333      0.036448                  -0.27092                  -0.11401                            0.147803                            0.056734                                1                         0.453014                    -0.42685                     -0.2123                      0.172072                      0.002757                     -0.60147                     -0.28809                 -0.27589                 -0.10496
+Housing and water Expenditure_2         -0.0673     -0.04375          -0.02003          -0.07636      0.055313      0.010273                  -0.16088                  -0.36194                            0.061267                             0.13674                         0.453014                                1                    -0.21768                    -0.43727                      0.115695                      0.032199                     -0.33761                     -0.65682                 -0.06592                 -0.08801
+Medical Care Expenditure_1             0.035715     0.009536          -0.07471          -0.05734      0.001815      0.004374                  0.096399                  0.065076                            -0.21368                            -0.08635                         -0.42685                         -0.21768                           1                    0.515753                      -0.11349                      -0.04776                     0.210654                      0.12953                 0.265703                 0.105476
+Medical Care Expenditure_2             0.008081     -0.15331          -0.06115          -0.18987      -0.01543      -0.00476                  0.049703                  0.329531                            -0.05615                            -0.26963                          -0.2123                         -0.43727                    0.515753                           1                      -0.09073                      -0.28154                     0.125289                     0.392495                 0.098547                 -0.02081
+Transportation Expenditure_1           0.166031     0.035129          0.128859          0.050524      0.161066      0.074282                  -0.27029                   -0.1228                            -0.13987                            -0.05094                         0.172072                         0.115695                    -0.11349                    -0.09073                             1                      0.209006                      -0.3593                     -0.15838                 -0.34024                 -0.18842
+Transportation Expenditure_2           0.034506     0.206884          0.008626          0.149619      0.061226       0.19113                  -0.00885                  -0.44322                            -0.04024                            0.200726                         0.002757                         0.032199                    -0.04776                    -0.28154                      0.209006                             1                     -0.07519                     -0.56747                 -0.08323                   0.2572
+Communication Expenditure_1            0.228098     0.137775           -0.0524          -0.00109      -0.10021      -0.05561                  0.041368                  0.054711                            -0.37865                            -0.18196                         -0.60147                         -0.33761                    0.210654                    0.125289                       -0.3593                      -0.07519                            1                     0.387831                 0.153503                 0.096844
+Communication Expenditure_2            0.098318     0.074472          -0.01956          -0.11888      -0.07946      -0.19388                  0.040349                  0.345523                            -0.12031                            -0.44608                         -0.28809                         -0.65682                     0.12953                    0.392495                      -0.15838                      -0.56747                     0.387831                            1                 0.069965                 -0.21142
+Education Expenditure_1                0.232556     0.094103          0.063983          0.011882      -0.19921      -0.06065                  -0.02827                  -0.04249                            -0.37954                            -0.12687                         -0.27589                         -0.06592                    0.265703                    0.098547                      -0.34024                      -0.08323                     0.153503                     0.069965                        1                 0.454685
+Education Expenditure_2                0.101495     0.186274          0.018048          0.158572      -0.07322      0.088612                  -0.01509                  -0.26594                            -0.17077                            0.079001                         -0.10496                         -0.08801                    0.105476                    -0.02081                      -0.18842                        0.2572                     0.096844                     -0.21142                 0.454685                        1
+
+
+                                                   Backward Selection               15:39 Sunday, December 6, 2026     3
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   CATDATA.FIESSORT 
+                                      Response Variable          House            
+                                      Number of Response Levels  3                
+                                      Model                      generalized logit
+                                      Optimization Technique     Newton-Raphson   
+
+                                         Number of Observations Read        77
+                                         Number of Observations Used        77
+
+                                                    Response Profile            
+
+                                        Ordered Value  House     Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      41
+                                                    2  2                      18
+                                                    3  3                      18
+
+                                Logits modeled use House='3' as the reference category.
+
+                                            Backward Elimination Procedure       
+
+                                      Step 0. The following effects were entered:
+
+Intercept  ExtendedFamily  NonRelated  Total Food Expenditu  Clothing, Footwear a  Housing and water Ex  Medical Care Expendi  Transportation Expen  Communication Expend  Education Expenditur
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               160.326                   164.611
+                                  SC                165.014                   211.487
+                                  -2 Log L          156.326                   124.611
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     31.7156        18      0.0238
+                                   Score                24.3909        18      0.1426
+                                   Wald                  6.3025        18      0.9948
+
+                                         Step 1. Effect NonRelated is removed:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               160.326                   161.172
+                                  SC                165.014                   203.361
+                                  -2 Log L          156.326                   125.172
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     31.1539        16      0.0129
+                                   Score                24.0025        16      0.0895
+                                   Wald                  7.4579        16      0.9634
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                0.5618         2      0.7551
+
+                                    Step 2. Effect Medical Care Expendi is removed:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               160.326                   158.049
+                                  SC                165.014                   195.550
+                                  -2 Log L          156.326                   126.049
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     30.2775        14      0.0070
+                                   Score                23.9133        14      0.0469
+                                   Wald                  7.1483        14      0.9288
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                1.4867         4      0.8290
+
+                                    Step 3. Effect Clothing, Footwear a is removed:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               160.326                   155.180
+                                  SC                165.014                   187.993
+                                  -2 Log L          156.326                   127.180
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     29.1465        12      0.0037
+                                   Score                23.2687        12      0.0255
+                                   Wald                  6.7302        12      0.8749
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                2.3929         6      0.8803
+
+                                    Step 4. Effect Education Expenditur is removed:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               160.326                   152.178
+                                  SC                165.014                   180.304
+                                  -2 Log L          156.326                   128.178
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     28.1482        10      0.0017
+                                   Score                23.1216        10      0.0103
+                                   Wald                  6.1053        10      0.8063
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                3.0524         8      0.9310
+
+                                    Step 5. Effect Communication Expend is removed:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               160.326                   149.652
+                                  SC                165.014                   173.090
+                                  -2 Log L          156.326                   129.652
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     26.6744         8      0.0008
+                                   Score                22.0969         8      0.0047
+                                   Wald                  5.3491         8      0.7197
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                4.1621        10      0.9397
+
+                                       Step 6. Effect ExtendedFamily is removed:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               160.326                   148.724
+                                  SC                165.014                   167.474
+                                  -2 Log L          156.326                   132.724
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     23.6028         6      0.0006
+                                   Score                19.5802         6      0.0033
+                                   Wald                 13.8980         6      0.0308
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                7.1874        12      0.8450
+
+                                    Step 7. Effect Housing and water Ex is removed:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               160.326                   149.182
+                                  SC                165.014                   163.245
+                                  -2 Log L          156.326                   137.182
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     19.1439         4      0.0007
+                                   Score                16.3843         4      0.0025
+                                   Wald                 11.6162         4      0.0204
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               10.7408        14      0.7063
+
+                                    Step 8. Effect Transportation Expen is removed:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               160.326                   155.514
+                                  SC                165.014                   164.889
+                                  -2 Log L          156.326                   147.514
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      8.8127         2      0.0122
+                                   Score                 9.5204         2      0.0086
+                                   Wald                  6.8184         2      0.0331
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               21.4219        16      0.1629
+
+               NOTE: No (additional) effects met the 0.05 significance level for removal from the model.
+
+                                            Summary of Backward Elimination                         
+
+                                     Effect
+                        Step  Removed                     DF  Number In  Wald Chi-Square  Pr > ChiSq
+                    --------  --------------------  --------  ---------  ---------------  ----------
+                           1  NonRelated                   2          8           0.5488      0.7600
+                           2  Medical Care Expendi         2          7           0.8883      0.6414
+                           3  Clothing, Footwear a         2          6           1.0472      0.5924
+                           4  Education Expenditur         2          5           1.0001      0.6065
+                           5  Communication Expend         2          4           1.3705      0.5040
+                           6  ExtendedFamily               2          3           2.7878      0.2481
+                           7  Housing and water Ex         2          2           3.7362      0.1544
+                           8  Transportation Expen         2          1           4.9961      0.0822
+
+                                                   Variables Selected 
+
+                                                  Variable            
+                                                  --------------------
+                                                  Total Food Expenditu
+
+                                       Analysis of Maximum Likelihood Estimates                            
+
+            Parameter             House           DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+            --------------------  --------  --------  --------  --------------  ---------------  ----------
+            Intercept             1                1    1.2776          0.5748           4.9411      0.0262
+            Intercept             2                1   -0.8847          0.6390           1.9168      0.1662
+            Total Food Expenditu  1                1   -5.1E-6         5.52E-6           0.8544      0.3553
+            Total Food Expenditu  2                1  7.675E-6        4.935E-6           2.4189      0.1199
+
+                                                  Odds Ratio Estimates                           
+
+                                                                       95% Wald Confidence Limits
+                       Effect                House     Point Estimate                            
+                       --------------------  --------  --------------  ------------  ------------
+                       Total Food Expenditu  1                  1.000         1.000         1.000
+                       Total Food Expenditu  2                  1.000         1.000         1.000
+
+                                   Parameter Estimates and Wald Confidence Intervals       
+
+                                                                      95% Confidence Limits
+                            Parameter             House     Estimate                       
+                            --------------------  --------  --------  ----------  ---------
+                            Intercept             1           1.2776      0.1511     2.4042
+                            Intercept             2          -0.8847     -2.1371     0.3677
+                            Total Food Expenditu  1          -5.1E-6    -1.59E-5   5.717E-6
+                            Total Food Expenditu  2         7.675E-6       -2E-6   1.735E-5
+
+                                   Odds Ratio Estimates and Wald Confidence Intervals
+
+                                                             95% Confidence Limits
+                                   Odds Ratio      Estimate                       
+                                   --------------  --------  ----------  ---------
+                                   ExtendedFamily     1.000       1.000      1.000
+
+                                   Odds Ratio Estimates and Wald Confidence Intervals            
+
+                                                                            95% Confidence Limits
+                       Effect                House          Unit  Estimate                       
+                       --------------------  --------  ---------  --------  ----------  ---------
+                       Total Food Expenditu  1         2000.0000     0.990       0.969      1.012
+                       Total Food Expenditu  2         2000.0000     1.015       0.996      1.035
+
+                                              Estimated Correlation Matrix                                     
+
+         Parameter                 Intercept_1  Intercept_2  Total Food Expenditure_1  Total Food Expenditure_2
+         ------------------------  -----------  -----------  ------------------------  ------------------------
+         Intercept_1                         1       0.5185                  -0.86853                  -0.50322
+         Intercept_2                    0.5185            1                  -0.39379                  -0.83991
+         Total Food Expenditure_1     -0.86853     -0.39379                         1                  0.540425
+         Total Food Expenditure_2     -0.50322     -0.83991                  0.540425                         1
+
